@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sortaria — Privacy Policy / Политика конфиденциальности</title>
-<meta name="description" content="Privacy policy of the Sortaria Android game: data on the device, Google Play Games cloud save, Google AdMob, consent, purchases.">
+<meta name="description" content="Privacy policy of the Sortaria Android game: data on the device, Google Play Games cloud save, ads (Yandex Ads, Google AdMob), game statistics (AppMetrica), Star Patrol rankings and name rules, consent, purchases.">
 <meta name="theme-color" content="#0a0b25">
 <meta name="referrer" content="no-referrer">
 <link rel="stylesheet" href="style.css">
@@ -24,18 +24,19 @@
   <h1>Privacy Policy</h1>
   <p class="meta">App: Sortaria: Color Ball Puzzle (Android, package <code>com.gemashak.colorsort</code>)<br>
   Developer: RS Game Studio<br>
-  Effective date: 18 November 2026</p>
+  Effective date: 28 December 2026</p>
 
-  <p>This policy explains what information the Sortaria game ("the app", "we", "us") handles and why. In short: <strong>we have no servers, no accounts of our own and no analytics of our own.</strong> Your progress is stored on your device and, if you sign in to Google Play Games, in your own Google Play Games cloud save. The app shows ads through Google AdMob, and Google collects some device data for that purpose, as described below.</p>
+  <p>This policy explains what information the Sortaria game ("the app", "we", "us") handles and why. In short: <strong>the game has no accounts of its own, and we do not ask for your real name or email.</strong> Your progress is stored on your device and, if you sign in to Google Play Games, in your own Google Play Games cloud save. If you play the Star Patrol, the player name you choose and your results are stored on our ranking server and are visible to other players (section 2b). The app shows ads through Yandex Ads and Google AdMob, and these companies collect some device data for that purpose. To understand where the game is too hard, the app also collects game statistics through AppMetrica, a Yandex service. All of this is described below.</p>
 
   <h2>1. Data stored only on your device</h2>
   <p>The app saves the following in its local storage (the WebView <code>localStorage</code> on your phone):</p>
   <ul>
     <li>your current level, earned stars and gem balance;</li>
     <li>settings: sound, music, color symbols mode, interface language;</li>
+    <li>your player in the ranking: the name you chose, a random number and a secret key that proves the results are yours;</li>
     <li>whether the "Remove ads" purchase is active, and the IDs of gem purchases already credited (so a purchase is never credited twice).</li>
   </ul>
-  <p>The app never sends this data to us. Apart from the optional cloud save and Android backup described in section 1a, it is not sent anywhere else. We cannot see it.</p>
+  <p>This data is not sent anywhere, except for the optional cloud save and Android backup (section 1a), the game statistics (section 2a) and the ranking (section 2b).</p>
   <p><strong>How to delete it:</strong> open Android <em>Settings → Apps → Sortaria → Storage → Clear data</em>, or uninstall the app. This resets your progress and settings. A purchase made with your Google account remains in Google Play and can be restored from there.</p>
 
   <h2>1a. Cloud save: Google Play Games Services</h2>
@@ -43,31 +44,68 @@
   <p><strong>How to delete it:</strong> open the Google Play Games app → Settings → <em>Delete Play Games account &amp; data</em> (or delete data for this game only), or manage it at <a href="https://myaccount.google.com/data-and-privacy">Google Account → Data &amp; privacy</a>.</p>
   <p>The app also allows Android's standard backup to your Google account (Android Auto Backup), which you control in Android <em>Settings → Google → Backup</em>.</p>
 
-  <h2>2. Advertising: Google AdMob</h2>
-  <p>The app is free and shows ads using the Google Mobile Ads SDK (Google AdMob), provided by Google LLC (for users in the EEA, the UK and Switzerland: Google Ireland Limited). The app shows a banner, occasional full-screen ads between levels, and optional rewarded videos that you start yourself (for an extra tube, a hint or extra undos).</p>
-  <p>According to Google's documentation, the Google Mobile Ads SDK automatically collects and shares the following data for advertising, analytics and fraud prevention:</p>
+  <h2>2. Advertising: Yandex Ads and Google AdMob</h2>
+  <p>The app is free and shows ads. Ads are served by two networks: the <strong>Yandex Advertising Network</strong> (Yandex Mobile Ads SDK) and <strong>Google AdMob</strong> (Google Mobile Ads SDK), which is connected through Yandex mediation. For each ad, mediation chooses which of the two networks shows it. The app shows a banner, occasional full-screen ads between levels, and optional rewarded videos that you start yourself (for an extra tube, a hint, extra undos or gems).</p>
+  <p>To deliver ads, measure them and prevent fraud, the Yandex Mobile Ads SDK and the Google Mobile Ads SDK automatically collect and share data from your device, in particular:</p>
   <ul>
-    <li><strong>IP address</strong>, which may be used to estimate the general location of the device;</li>
-    <li><strong>product interactions</strong>, such as app launches, taps and video views;</li>
-    <li><strong>diagnostic information</strong>, such as app launch time, hang rate and energy usage;</li>
-    <li><strong>device and account identifiers</strong>: the Android advertising ID, the app set ID and, if applicable, other identifiers related to signed-in accounts on the device.</li>
+    <li><strong>IP address</strong>, which may be used to estimate the general (city-level) location of the device;</li>
+    <li><strong>device information</strong>, such as device model, operating system version, language, screen size and network type;</li>
+    <li><strong>identifiers</strong>: the Android advertising ID and the app set ID;</li>
+    <li><strong>ad interactions and diagnostics</strong>, such as ad views, taps, video completion and SDK performance data.</li>
   </ul>
-  <p>Google states that this data is encrypted in transit (TLS). Google processes it under its own privacy policy. We do not receive this data in a form that identifies you; we only see aggregated reports in AdMob (for example, the number of ad impressions and earnings).</p>
-  <p>Source: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads SDK: Google Play data disclosure</a>.</p>
+  <p><strong>What Google AdMob receives.</strong> According to <a href="https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure">Google's description of its SDK</a>: the IP address, from which the general location is estimated; app launches, taps and video views; diagnostics, such as crash logs, app launch time, hang rate and energy usage; the Android advertising ID, the app set ID and, if applicable, other identifiers related to accounts signed in on the device. Google uses this data for advertising, analytics and fraud prevention. The game does not request access to your location. Google's rules: <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  <p>This data is sent encrypted (HTTPS) directly to Yandex and Google and is processed under their privacy policies (see section 9). Google explains this in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>. We do not receive this data in a form that identifies you; we only see aggregated reports (for example, the number of ad impressions and earnings).</p>
 
   <h3>Personalised and non-personalised ads</h3>
-  <p><strong>Personalised ads</strong> are chosen based on your interests, which Google may infer from your activity in apps and on websites. <strong>Non-personalised ads</strong> are not based on your past behaviour: they use contextual information, including coarse (for example, city-level) location based on your current location. According to Google, non-personalised ads still use cookies or mobile ad identifiers for frequency capping and aggregated ad reporting. Where you have not given consent, Google may also show limited ads.</p>
+  <p><strong>Personalised ads</strong> are chosen based on your interests, which Yandex and Google may infer from your activity in apps. <strong>Non-personalised ads</strong> are not based on your past behaviour; they use contextual information such as the app itself and coarse location. Even for non-personalised ads, Yandex may use the advertising ID for frequency capping, fraud prevention and aggregated reporting. What a refusal means for Google is described in section 3.</p>
   <p>You can control ads on your device at any time:</p>
   <ul>
-    <li>reset or delete your advertising ID in Android <em>Settings → Privacy → Ads</em> (on some devices: <em>Settings → Google → Ads</em>);</li>
-    <li>manage ad personalisation for your Google account in <a href="https://myadcenter.google.com/">My Ad Center</a>;</li>
-    <li>on Android versions that support the Privacy Sandbox, the ads SDK may use Android's ad APIs (the app declares the related <code>ACCESS_ADSERVICES_*</code> permissions); you can turn these features off in Android <em>Settings → Privacy → Ads</em>.</li>
+    <li>reset or delete your advertising ID in Android <em>Settings → Privacy → Ads</em> (on some devices: <em>Settings → Google → Ads</em>); after deletion, ads can no longer be personalised using this ID;</li>
+    <li>buy "Remove ads" in the game to turn off the banner and the ads between levels.</li>
   </ul>
 
+  <h2>2a. Game statistics: AppMetrica</h2>
+  <p>From version 1.4.0 the app uses <strong>AppMetrica</strong>, a statistics service provided by Yandex. We use it for one purpose: to see at which step players get stuck or leave, and to make the game better.</p>
+  <p><strong>What the game sends:</strong></p>
+  <ul>
+    <li>the first launch and the language of the game;</li>
+    <li>the tutorial: started, finished or skipped;</li>
+    <li>levels: the level number and attempt, when it was started, won, restarted or left, the number of moves, time and stars;</li>
+    <li>the use of undo, hints and extra tubes, and whether they were free, paid with gems or received for a video;</li>
+    <li>rewarded videos: offered, watched or not shown (with the reason), and the fact that a full-screen ad was shown;</li>
+    <li>opening the shop and in-game items bought with gems (the item and its price in gems).</li>
+  </ul>
+  <p><strong>What AppMetrica adds automatically:</strong> a random identifier of this installation, device model, Android version, screen size, device language, app version, network type and IP address, from which AppMetrica estimates the country and city.</p>
+  <p><strong>What is not sent:</strong> your name, email, Google Play Games profile, precise location, advertising ID, payment details or a list of your apps. We turned off the collection of location, advertising identifiers, crash reports and purchases in AppMetrica.</p>
+  <p>The data is sent encrypted to Yandex, which processes it for us. We see it as reports, for example how many players finished level 10. We do not use it to show ads.</p>
+
+  <h2 id="ranking">2b. Star Patrol rankings</h2>
+  <p>The Star Patrol is a daily level that is the same for everyone. From version 1.4.0 its rankings for the day and for the month work without any sign-in and are kept on our own server hosted by <strong>Cloudflare</strong> (Cloudflare Workers and D1).</p>
+  <p><strong>What the server stores:</strong></p>
+  <ul>
+    <li>the player name you choose. You do not have to use your real name: the game suggests a name such as "Player 4821";</li>
+    <li>a random number created by the game, and a hash of your secret key. They are not linked to your Google account, phone number or advertising ID;</li>
+    <li>your Star Patrol results: the date, the number of moves, the time and the points, and the date of your last activity;</li>
+    <li>reports about names: who reported whom.</li>
+  </ul>
+  <p>To check that a result is real, the game also sends the list of moves of that attempt. The server replays it and does not store it. If you never play the Star Patrol, no player is created on the server. Opening the ranking only downloads the list.</p>
+  <p><strong>What other players see:</strong> your name, place and results. The rankings are visible to everyone who has the game.</p>
+  <p><strong>Purpose:</strong> to run the rankings and protect them from cheating and abuse. We do not use this data for ads. Data is sent encrypted (HTTPS). Cloudflare processes it for us as a hosting provider. It also receives your IP address with each request; it is used to limit the number of requests and is not saved in the ranking database, but may stay in Cloudflare's technical logs for a short time.</p>
+  <p><strong>How long it is kept:</strong> daily results are deleted after 70 days, monthly results after about 100 days, reports after 90 days. A player who has not played for 400 days is deleted completely.</p>
+  <p><strong>How to delete it:</strong> open the game's settings and tap <em>"Remove me from the ranking"</em>. Your name, number and all results are deleted from the server right away. Your levels, gems and skins stay. You can change your name at any time in the same place or in the ranking.</p>
+
+  <h3 id="names">Rules for player names</h3>
+  <ul>
+    <li>no insults, swearing, hate or sexual content;</li>
+    <li>no advertising, links or contacts;</li>
+    <li>no personal data of other people, and do not pretend to be someone else. We advise you not to use your own full name, phone number or address either.</li>
+  </ul>
+  <p>Any player can report a name: tap a row in the ranking and choose <em>"Report this name"</em>. After reports from several players the name is replaced with "Player" and a number. If this happens again, the player can no longer choose a name. By choosing a name and tapping "Play" you accept these rules.</p>
+
   <h2>3. Consent (EEA, UK, Switzerland)</h2>
-  <p>If you are in the European Economic Area, the United Kingdom or Switzerland, the app shows a consent form from Google's User Messaging Platform (UMP) before ads are requested. In this form you can agree to or refuse personalised ads and the use of identifiers. Your choice is stored on your device and is passed to Google with ad requests.</p>
-  <p><strong>How to change your choice:</strong> open the game's settings and tap <em>"Privacy settings"</em> to show the consent form again. You can also clear the app's data (see section 1); the form will then be shown on the next launch.</p>
-  <p>Where US state privacy laws apply and Google shows a corresponding message, you can opt out of the use of your data for targeted advertising through the same privacy settings.</p>
+  <p>If you are in the European Economic Area, the United Kingdom or Switzerland, the app asks for your consent before any ads are requested. You can allow personalised ads or choose non-personalised ads only. The question names both networks, Yandex and Google. Your choice is stored on your device and passed to the Yandex Mobile Ads SDK, which requests ads and runs the mediation that Google AdMob is connected through. If you choose non-personalised ads only, the app also turns on <a href="https://support.google.com/admob/answer/10105530">limited ads</a> for Google AdMob: Google does not use personal data to personalise them. Google still uses the IP address to deliver the ad and may use local storage only to detect fraud. If you answered this question before version 1.4.0, the app will ask it once more, because the earlier question did not name Google.</p>
+  <p>The same window has a separate <em>"Game statistics"</em> switch. It is off. Until you turn it on, no game statistics are sent, AppMetrica is not started and automatic analytics events of the Yandex Mobile Ads SDK are turned off. Consent to ads does not turn statistics on, and the game works the same way without it.</p>
+  <p><strong>How to change your choice:</strong> open the game's settings and tap <em>"Privacy settings"</em>: both the ads choice and the statistics switch are there. You can withdraw your consent at any time. You can also clear the app's data (see section 1); the question will then be shown again on the next launch.</p>
 
   <h2>4. In-app purchases: Google Play Billing</h2>
   <p>The app offers optional purchases sold through Google Play Billing: a one-time "Remove ads" purchase and packs of gems (in-game currency). The payment is processed entirely by Google. We do not receive or store your card number, billing address or other payment details. Google Play gives the app only the information needed to confirm the purchase (such as the product ID and purchase status); the app checks it on the device and remembers that ads are removed. Google's handling of payment data is described in the <a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments Privacy Notice</a>.</p>
@@ -76,29 +114,29 @@
 
   <h2>5. What we do not do</h2>
   <ul>
-    <li>We do not operate our own servers and do not receive your data.</li>
-    <li>We have no accounts of our own; the only sign-in is the optional Google Play Games sign-in. There are no chats or user-generated content.</li>
-    <li>We do not use analytics or crash-reporting services of our own.</li>
+    <li>We do not collect anything on our own server except the ranking data listed in section 2b. Apart from it, we see only reports on ads and game statistics (sections 2 and 2a).</li>
+    <li>We have no accounts of our own; the only sign-in is the optional Google Play Games sign-in. There are no chats. The only thing players see from each other is the player name and results in the ranking.</li>
+    <li>We do not use crash-reporting services of our own. Google's ad SDK may receive crash logs (see section 2).</li>
     <li>We do not request access to your location, contacts, photos, camera or microphone.</li>
     <li>We do not sell your personal information.</li>
   </ul>
-  <p>The app needs internet access only for ads, purchases and the optional cloud save. It also declares the advertising ID permission (<code>com.google.android.gms.permission.AD_ID</code>), which is added by the Google Mobile Ads SDK.</p>
+  <p>The app needs internet access only for ads, game statistics, purchases, the ranking and the optional cloud save. It also declares the advertising ID permission (<code>com.google.android.gms.permission.AD_ID</code>), which is added by the advertising SDKs.</p>
 
   <h2>6. Children</h2>
   <p>The app is not intended for children under 13, and we do not knowingly collect personal information from children. The app is meant for teenagers (13 and older) and adults. If you believe a child has used the app and want help, contact us at the address below.</p>
 
   <h2>7. Your rights</h2>
-  <p>Depending on where you live (for example, under the GDPR or US state privacy laws), you may have rights to access, delete or object to the processing of your personal data. Because we do not hold any personal data about you, data stored on your device and in your cloud save can be deleted as described in sections 1 and 1a. For data processed by Google for advertising, use the controls above or contact Google through its privacy policy. You may also contact us, and we will help as far as we can. You have the right to lodge a complaint with your local data protection authority.</p>
+  <p>Depending on where you live (for example, under the GDPR or US state privacy laws), you may have rights to access, delete or object to the processing of your personal data. Data stored on your device and in your cloud save can be deleted as described in sections 1 and 1a. You can delete your ranking data yourself in the game's settings (section 2b). Game statistics are not linked to your name, email or account; in the EEA, the UK and Switzerland you can turn them off at any time (section 3). For data processed for advertising, use the controls above or contact the provider through its privacy policy (section 9). You may also contact us, and we will help as far as we can. You have the right to lodge a complaint with your local data protection authority.</p>
 
   <h2>8. Data retention and security</h2>
-  <p>Data on your device is kept until you clear the app's data or uninstall the app; it is protected by Android's app sandbox. Google keeps advertising data according to its own retention policies.</p>
+  <p>Data on your device is kept until you clear the app's data or uninstall the app; it is protected by Android's app sandbox. Ranking data is kept for the periods given in section 2b. Yandex and Google keep advertising data according to their own retention policies, and Yandex does the same for AppMetrica statistics; we can also delete the statistics of our app in AppMetrica.</p>
 
   <h2>9. Third-party policies</h2>
   <ul>
-    <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
-    <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a></li>
-    <li><a href="https://policies.google.com/technologies/ads">How Google uses cookies and identifiers in advertising</a></li>
-    <li><a href="https://support.google.com/admob/answer/7676680">Personalised and non-personalised ads (Google AdMob Help)</a></li>
+        <li><a href="https://yandex.com/legal/confidential/">Yandex Privacy Policy</a> (ads, AppMetrica)</li>
+    <li><a href="https://yandex.com/legal/metrica_agreement/">Yandex Data Processing Agreement</a> (AppMetrica)</li>
+    <li><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a> (hosting of the ranking server)</li>
+    <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a> (AdMob ads, Google Play, Google Play Games)</li>
     <li><a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments Privacy Notice</a></li>
   </ul>
 
@@ -116,18 +154,19 @@
   <h1>Политика конфиденциальности</h1>
   <p class="meta">Приложение: Sortaria: Color Ball Puzzle (Android, пакет <code>com.gemashak.colorsort</code>)<br>
   Разработчик: RS Game Studio<br>
-  Дата вступления в силу: 18 ноября 2026 г.</p>
+  Дата вступления в силу: 28 декабря 2026 г.</p>
 
-  <p>Эта политика объясняет, какие данные обрабатывает игра Sortaria («приложение», «мы») и зачем. Коротко: <strong>у нас нет своих серверов, своих аккаунтов и собственной аналитики.</strong> Ваш прогресс хранится на устройстве, а если вы вошли в Google Play Игры, то ещё и в вашем облачном сохранении Google Play Игр. Приложение показывает рекламу через Google AdMob, и для этого Google собирает некоторые данные устройства. Подробности ниже.</p>
+  <p>Эта политика объясняет, какие данные обрабатывает игра Sortaria («приложение», «мы») и зачем. Коротко: <strong>своих аккаунтов в игре нет, мы не спрашиваем настоящее имя и почту.</strong> Ваш прогресс хранится на устройстве, а если вы вошли в Google Play Игры, то ещё и в вашем облачном сохранении Google Play Игр. Если вы играете в «Звёздный патруль», выбранное вами имя игрока и результаты хранятся на нашем сервере рейтинга, и их видят другие игроки (раздел 2б). Приложение показывает рекламу через Yandex Ads и Google AdMob, и для этого Яндекс и Google собирают некоторые данные устройства. Чтобы понять, где игра слишком трудная, приложение также собирает статистику игры через AppMetrica, сервис Яндекса. Подробности ниже.</p>
 
   <h2>1. Данные, которые хранятся только на устройстве</h2>
   <p>Приложение сохраняет в своём локальном хранилище (<code>localStorage</code> встроенного WebView на вашем телефоне):</p>
   <ul>
     <li>текущий уровень, полученные звёзды и баланс кристаллов;</li>
     <li>настройки: звук, музыка, режим символов цветов, язык интерфейса;</li>
+    <li>вашего игрока в рейтинге: выбранное имя, случайный номер и секретный ключ, который подтверждает, что результаты ваши;</li>
     <li>отметку о том, что покупка «Убрать рекламу» активна, и идентификаторы уже зачисленных покупок кристаллов (чтобы покупка не зачислилась дважды).</li>
   </ul>
-  <p>Приложение никогда не отправляет эти данные нам. Кроме необязательного облачного сохранения и резервной копии Android из раздела 1а, они никуда не передаются. Мы их не видим.</p>
+  <p>Эти данные никуда не передаются, кроме необязательного облачного сохранения и резервной копии Android (раздел 1а), статистики игры (раздел 2а) и рейтинга (раздел 2б).</p>
   <p><strong>Как удалить:</strong> откройте <em>Настройки Android → Приложения → Sortaria → Хранилище → Очистить данные</em> или удалите приложение. Прогресс и настройки при этом сбросятся. Покупка, сделанная с вашего аккаунта Google, остаётся в Google Play и восстанавливается оттуда.</p>
 
   <h2>1а. Облачное сохранение: Google Play Игры</h2>
@@ -135,31 +174,68 @@
   <p><strong>Как удалить:</strong> откройте приложение Google Play Игры → Настройки → <em>Удалить аккаунт и данные Play Игр</em> (или данные только этой игры) либо управляйте данными в разделе <a href="https://myaccount.google.com/data-and-privacy">Аккаунт Google → Данные и конфиденциальность</a>.</p>
   <p>Приложение также разрешает стандартное резервное копирование Android в аккаунт Google (Android Auto Backup). Оно настраивается в <em>Настройках Android → Google → Резервное копирование</em>.</p>
 
-  <h2>2. Реклама: Google AdMob</h2>
-  <p>Приложение бесплатное и показывает рекламу через Google Mobile Ads SDK (Google AdMob) компании Google LLC (для пользователей из ЕЭЗ, Великобритании и Швейцарии — Google Ireland Limited). В игре есть баннер, иногда полноэкранная реклама между уровнями и видео за награду, которые вы запускаете сами по желанию (лишняя колба, подсказка или дополнительные отмены хода).</p>
-  <p>Согласно документации Google, Google Mobile Ads SDK автоматически собирает и передаёт следующие данные для показа рекламы, аналитики и защиты от мошенничества:</p>
+  <h2>2. Реклама: Yandex Ads и Google AdMob</h2>
+  <p>Приложение бесплатное и показывает рекламу. Рекламу показывают две сети: <strong>Рекламная сеть Яндекса</strong> (Yandex Mobile Ads SDK) и <strong>Google AdMob</strong> (Google Mobile Ads SDK), подключённая через медиацию Яндекса. Медиация каждый раз выбирает, какая из двух сетей покажет объявление. Приложение показывает баннер, иногда полноэкранную рекламу между уровнями и видео за вознаграждение, которое вы запускаете сами (за дополнительную колбу, подсказку, отмены ходов или кристаллы).</p>
+  <p>Для показа рекламы, её учёта и защиты от мошенничества Yandex Mobile Ads SDK и Google Mobile Ads SDK автоматически собирают и передают данные устройства, в частности:</p>
   <ul>
-    <li><strong>IP-адрес</strong>, по которому можно приблизительно определить местоположение устройства;</li>
-    <li><strong>взаимодействия с приложением</strong>: запуски, нажатия, просмотры видео;</li>
-    <li><strong>диагностические данные</strong>: время запуска приложения, частота зависаний, энергопотребление;</li>
-    <li><strong>идентификаторы устройства и аккаунта</strong>: рекламный идентификатор Android, идентификатор набора приложений (app set ID) и, если применимо, другие идентификаторы, связанные с аккаунтами, в которые выполнен вход на устройстве.</li>
+    <li><strong>IP-адрес</strong>, по которому можно примерно определить местоположение устройства (на уровне города);</li>
+    <li><strong>сведения об устройстве</strong>: модель, версию ОС, язык, размер экрана и тип сети;</li>
+    <li><strong>идентификаторы</strong>: рекламный идентификатор Android и идентификатор набора приложений (app set ID);</li>
+    <li><strong>взаимодействия с рекламой и диагностику</strong>: показы, нажатия, досмотр видео и данные о работе SDK.</li>
   </ul>
-  <p>По заявлению Google, эти данные передаются в зашифрованном виде (TLS). Google обрабатывает их по своей политике конфиденциальности. Мы не получаем эти данные в виде, позволяющем установить вашу личность: нам доступны только сводные отчёты AdMob (например, число показов рекламы и доход).</p>
-  <p>Источник: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads SDK: раскрытие данных для Google Play</a>.</p>
+  <p><strong>Что получает Google AdMob.</strong> Согласно <a href="https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure">описанию SDK от Google</a>: IP-адрес, по которому определяется примерное местоположение; запуски приложения, нажатия и просмотры видео; диагностику, например отчёты о сбоях, время запуска, частоту зависаний и расход энергии; рекламный идентификатор Android, идентификатор набора приложений и, если применимо, другие идентификаторы, связанные с аккаунтами на устройстве. Google использует эти данные для рекламы, аналитики и защиты от мошенничества. Доступ к геопозиции игра не запрашивает. Правила Google: <a href="https://policies.google.com/privacy?hl=ru">политика конфиденциальности Google</a>.</p>
+  <p>Эти данные передаются в зашифрованном виде (HTTPS) напрямую в Яндекс и Google и обрабатываются по их политикам конфиденциальности (см. раздел 9). Google рассказывает об этом на странице <a href="https://policies.google.com/technologies/partner-sites?hl=ru">«Как Google обрабатывает информацию, которая поступает от сайтов и приложений, использующих наши сервисы»</a>. Мы не получаем эти данные в виде, позволяющем вас идентифицировать: нам доступны только сводные отчёты (например, число показов и доход).</p>
 
   <h3>Персонализированная и неперсонализированная реклама</h3>
-  <p><strong>Персонализированная реклама</strong> подбирается по вашим интересам, которые Google может определить по вашей активности в приложениях и на сайтах. <strong>Неперсонализированная реклама</strong> не опирается на ваше прошлое поведение: она использует контекст, в том числе приблизительное местоположение (например, город) по текущему положению. По данным Google, для неперсонализированной рекламы всё равно используются файлы cookie или рекламные идентификаторы, чтобы ограничивать частоту показов и составлять сводную статистику. Если вы не дали согласия, Google может показывать ограниченную рекламу (Limited Ads).</p>
+  <p><strong>Персонализированная реклама</strong> подбирается по вашим интересам, которые Яндекс и Google могут определить по вашей активности в приложениях. <strong>Неперсонализированная реклама</strong> не зависит от вашего прошлого поведения: она подбирается по контексту, например по самому приложению и примерному местоположению. Даже для неперсонализированной рекламы Яндекс может использовать рекламный идентификатор, чтобы ограничивать частоту показов, бороться с мошенничеством и вести сводную статистику. Что отказ означает для Google, описано в разделе 3.</p>
   <p>Управлять рекламой на устройстве можно в любой момент:</p>
   <ul>
-    <li>сбросить или удалить рекламный идентификатор в <em>Настройках Android → Конфиденциальность → Реклама</em> (на некоторых устройствах: <em>Настройки → Google → Реклама</em>);</li>
-    <li>настроить персонализацию рекламы для аккаунта Google в разделе <a href="https://myadcenter.google.com/">«Мой центр рекламы»</a>;</li>
-    <li>на версиях Android с поддержкой Privacy Sandbox рекламный SDK может использовать рекламные API Android (приложение объявляет связанные разрешения <code>ACCESS_ADSERVICES_*</code>). Эти функции отключаются в <em>Настройках Android → Конфиденциальность → Реклама</em>.</li>
+    <li>сбросить или удалить рекламный идентификатор: Android <em>Настройки → Конфиденциальность → Реклама</em> (на некоторых устройствах: <em>Настройки → Google → Реклама</em>); после удаления реклама не может персонализироваться по этому идентификатору;</li>
+    <li>купить в игре «Убрать рекламу», чтобы отключить баннер и рекламу между уровнями.</li>
   </ul>
 
+  <h2>2а. Статистика игры: AppMetrica</h2>
+  <p>С версии 1.4.0 приложение использует <strong>AppMetrica</strong> — сервис статистики Яндекса. Цель одна: увидеть, на каком шаге игроки застревают или уходят, и сделать игру лучше.</p>
+  <p><strong>Что отправляет игра:</strong></p>
+  <ul>
+    <li>первый запуск и язык игры;</li>
+    <li>обучение: начато, пройдено или пропущено;</li>
+    <li>уровни: номер уровня и попытка, начало, победа, перезапуск или уход, число ходов, время и звёзды;</li>
+    <li>использование отмены, подсказки и дополнительной колбы и то, как они получены: бесплатно, за кристаллы или за видео;</li>
+    <li>видео за награду: предложено, просмотрено или не показано (с причиной), а также факт показа полноэкранной рекламы;</li>
+    <li>открытие магазина и предметы, купленные за кристаллы (предмет и его цена в кристаллах).</li>
+  </ul>
+  <p><strong>Что AppMetrica добавляет сама:</strong> случайный идентификатор этой установки, модель устройства, версию Android, размер экрана, язык устройства, версию приложения, тип сети и IP-адрес, по которому AppMetrica примерно определяет страну и город.</p>
+  <p><strong>Что не отправляется:</strong> имя, почта, профиль Google Play Игр, точное местоположение, рекламный идентификатор, платёжные данные и список ваших приложений. Сбор местоположения, рекламных идентификаторов, отчётов о сбоях и покупок в AppMetrica мы выключили.</p>
+  <p>Данные передаются в Яндекс в зашифрованном виде, он обрабатывает их для нас. Мы видим их в виде отчётов: например, сколько игроков прошли уровень 10. Для показа рекламы мы их не используем.</p>
+
+  <h2 id="ranking-ru">2б. Рейтинг «Звёздного патруля»</h2>
+  <p>«Звёздный патруль» — ежедневный уровень, одинаковый для всех. С версии 1.4.0 его рейтинг за день и за месяц работает без входа в аккаунт и хранится на нашем сервере, который размещён у <strong>Cloudflare</strong> (Cloudflare Workers и D1).</p>
+  <p><strong>Что хранит сервер:</strong></p>
+  <ul>
+    <li>имя игрока, которое вы выбрали. Настоящее имя указывать не нужно: игра сама предлагает имя вида «Игрок 4821»;</li>
+    <li>случайный номер, который создала игра, и хеш вашего секретного ключа. Они не связаны с аккаунтом Google, номером телефона и рекламным идентификатором;</li>
+    <li>результаты «Звёздного патруля»: дату, число ходов, время и баллы, а также дату последней активности;</li>
+    <li>жалобы на имена: кто на кого пожаловался.</li>
+  </ul>
+  <p>Чтобы проверить, что результат настоящий, игра отправляет и список ходов этой попытки. Сервер повторяет их и не сохраняет. Если вы не играете в «Звёздный патруль», игрок на сервере не создаётся. При открытии рейтинга игра только загружает список.</p>
+  <p><strong>Что видят другие игроки:</strong> ваше имя, место и результаты. Рейтинг виден всем, у кого есть игра.</p>
+  <p><strong>Зачем это нужно:</strong> чтобы рейтинг работал и был защищён от обмана и злоупотреблений. Для рекламы мы эти данные не используем. Данные передаются в зашифрованном виде (HTTPS). Cloudflare обрабатывает их для нас как хостинг. С каждым запросом он получает и ваш IP-адрес: по нему ограничивается число запросов. В базу рейтинга IP-адрес не записывается, но может недолго храниться в технических журналах Cloudflare.</p>
+  <p><strong>Сколько хранится:</strong> дневные результаты удаляются через 70 дней, месячные примерно через 100 дней, жалобы через 90 дней. Игрок, который не играл 400 дней, удаляется полностью.</p>
+  <p><strong>Как удалить:</strong> откройте настройки игры и нажмите <em>«Удалить меня из рейтинга»</em>. Имя, номер и все результаты сразу удаляются с сервера. Уровни, кристаллы и оформление останутся. Сменить имя можно в любой момент там же или в рейтинге.</p>
+
+  <h3 id="names-ru">Правила для имён игроков</h3>
+  <ul>
+    <li>без оскорблений, мата, вражды и сексуального содержания;</li>
+    <li>без рекламы, ссылок и контактов;</li>
+    <li>без личных данных других людей; нельзя выдавать себя за другого человека. Своё полное имя, телефон и адрес тоже лучше не указывать.</li>
+  </ul>
+  <p>Пожаловаться на имя может любой игрок: нажмите на строку в рейтинге и выберите <em>«Пожаловаться на имя»</em>. После жалоб нескольких игроков имя заменяется на «Игрок» с номером. Если это повторится, выбрать имя больше будет нельзя. Выбирая имя и нажимая «Играть», вы соглашаетесь с этими правилами.</p>
+
   <h2>3. Согласие (ЕЭЗ, Великобритания, Швейцария)</h2>
-  <p>Если вы находитесь в Европейской экономической зоне, Великобритании или Швейцарии, перед запросом рекламы приложение показывает форму согласия Google User Messaging Platform (UMP). В ней можно согласиться на персонализированную рекламу и использование идентификаторов или отказаться от них. Ваш выбор хранится на устройстве и передаётся Google вместе с запросами рекламы.</p>
-  <p><strong>Как изменить выбор:</strong> откройте настройки игры и нажмите <em>«Настройки конфиденциальности»</em>, форма откроется снова. Можно также очистить данные приложения (см. раздел 1), и тогда форма появится при следующем запуске.</p>
-  <p>Если на вас распространяются законы о конфиденциальности штатов США и Google показывает соответствующее сообщение, в тех же настройках конфиденциальности можно отказаться от использования ваших данных для таргетированной рекламы.</p>
+  <p>Если вы находитесь в Европейской экономической зоне, Великобритании или Швейцарии, приложение спрашивает ваше согласие до того, как запросит рекламу. Можно разрешить персонализированную рекламу или выбрать только неперсонализированную. В вопросе названы обе сети, Яндекс и Google. Ваш выбор хранится на устройстве и передаётся в Yandex Mobile Ads SDK: он запрашивает рекламу и управляет медиацией, через которую подключён Google AdMob. Если вы выбрали только неперсонализированную рекламу, приложение также включает для Google AdMob <a href="https://support.google.com/admob/answer/10105530?hl=ru">ограниченную рекламу</a>: Google не использует персональные данные, чтобы подбирать её под вас. IP-адрес по-прежнему нужен для доставки объявления, а локальное хранилище Google может использовать только для защиты от мошенничества. Если вы отвечали на этот вопрос до версии 1.4.0, приложение задаст его ещё раз, потому что раньше Google в нём не был назван.</p>
+  <p>В том же окне есть отдельный переключатель <em>«Статистика игры»</em>. Он выключен. Пока вы его не включите, статистика игры не отправляется, AppMetrica не запускается, а автоматические события аналитики Yandex Mobile Ads SDK выключены. Согласие на рекламу статистику не включает. Без неё игра работает так же.</p>
+  <p><strong>Как изменить выбор:</strong> откройте настройки игры и нажмите <em>«Настройки конфиденциальности»</em>: там и выбор рекламы, и переключатель статистики. Отозвать согласие можно в любой момент. Можно также очистить данные приложения (см. раздел 1) — тогда вопрос появится снова при следующем запуске.</p>
 
   <h2>4. Покупки в приложении: Google Play Billing</h2>
   <p>В приложении есть необязательные покупки через Google Play Billing: разовая покупка «Убрать рекламу» и наборы кристаллов (игровая валюта). Оплату полностью обрабатывает Google. Мы не получаем и не храним номер карты, платёжный адрес и другие платёжные данные. Google Play передаёт приложению только сведения, нужные для подтверждения покупки (например, идентификатор товара и статус покупки). Приложение проверяет их на устройстве и запоминает, что реклама отключена. Как Google обращается с платёжными данными, описано в <a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&amp;ldt=privacynotice">Уведомлении о конфиденциальности Google Payments</a>.</p>
@@ -168,29 +244,29 @@
 
   <h2>5. Чего мы не делаем</h2>
   <ul>
-    <li>Не держим своих серверов и не получаем ваши данные.</li>
-    <li>У нас нет своих аккаунтов: единственный вход — необязательный вход в Google Play Игры. Чатов и пользовательского контента нет.</li>
-    <li>Не используем собственную аналитику и сервисы отчётов о сбоях.</li>
+    <li>Не собираем на своём сервере ничего, кроме данных рейтинга из раздела 2б. Помимо них мы видим только отчёты о рекламе и статистике игры (разделы 2 и 2а).</li>
+    <li>У нас нет своих аккаунтов: единственный вход — необязательный вход в Google Play Игры. Чатов нет. Игроки видят друг у друга только имя и результаты в рейтинге.</li>
+    <li>Не используем своих сервисов отчётов о сбоях. Отчёты о сбоях может получать рекламный SDK Google (см. раздел 2).</li>
     <li>Не запрашиваем доступ к местоположению, контактам, фото, камере и микрофону.</li>
     <li>Не продаём ваши персональные данные.</li>
   </ul>
-  <p>Доступ в интернет нужен приложению только для рекламы, покупок и необязательного облачного сохранения. Также в приложении объявлено разрешение на рекламный идентификатор (<code>com.google.android.gms.permission.AD_ID</code>), его добавляет Google Mobile Ads SDK.</p>
+  <p>Доступ в интернет нужен приложению только для рекламы, статистики игры, покупок, рейтинга и необязательного облачного сохранения. Также в приложении объявлено разрешение на рекламный идентификатор (<code>com.google.android.gms.permission.AD_ID</code>), его добавляют рекламные SDK.</p>
 
   <h2>6. Дети</h2>
   <p>Приложение не предназначено для детей младше 13 лет, и мы сознательно не собираем персональные данные детей. Игра рассчитана на подростков от 13 лет и взрослых. Если вы считаете, что приложением пользовался ребёнок, и вам нужна помощь, напишите нам по адресу ниже.</p>
 
   <h2>7. Ваши права</h2>
-  <p>В зависимости от места жительства (например, по GDPR или законам штатов США) у вас могут быть права на доступ к персональным данным, их удаление и возражение против обработки. Мы не храним о вас персональных данных, а данные на устройстве и в облачном сохранении можно удалить способами из разделов 1 и 1а. Для данных, которые Google обрабатывает для рекламы, используйте настройки выше или обратитесь в Google через его политику конфиденциальности. Можно написать и нам, мы поможем, чем сможем. Вы также вправе подать жалобу в местный орган по защите данных.</p>
+  <p>В зависимости от места жительства (например, по GDPR или законам штатов США) у вас могут быть права на доступ к персональным данным, их удаление и возражение против обработки. Данные на устройстве и в облачном сохранении можно удалить способами из разделов 1 и 1а. Данные рейтинга вы удаляете сами в настройках игры (раздел 2б). Статистика игры не связана с вашим именем, почтой или аккаунтом; в ЕЭЗ, Великобритании и Швейцарии её можно выключить в любой момент (раздел 3). Для данных, которые обрабатываются для рекламы, используйте настройки выше или обратитесь к поставщику через его политику конфиденциальности (раздел 9). Можно написать и нам, мы поможем, чем сможем. Вы также вправе подать жалобу в местный орган по защите данных.</p>
 
   <h2>8. Срок хранения и безопасность</h2>
-  <p>Данные на устройстве хранятся, пока вы не очистите данные приложения или не удалите его. Их защищает изоляция приложений Android (песочница). Google хранит рекламные данные по своим правилам.</p>
+  <p>Данные на устройстве хранятся, пока вы не очистите данные приложения или не удалите его. Их защищает изоляция приложений Android (песочница). Данные рейтинга хранятся в сроки из раздела 2б. Яндекс и Google хранят рекламные данные по своим правилам, а Яндекс по своим правилам хранит и статистику AppMetrica; мы также можем удалить статистику нашего приложения в AppMetrica.</p>
 
   <h2>9. Политики третьих сторон</h2>
   <ul>
-    <li><a href="https://policies.google.com/privacy?hl=ru">Политика конфиденциальности Google</a></li>
-    <li><a href="https://policies.google.com/technologies/partner-sites?hl=ru">Как Google использует информацию с сайтов и из приложений, которые используют его сервисы</a></li>
-    <li><a href="https://policies.google.com/technologies/ads?hl=ru">Как Google использует файлы cookie и идентификаторы в рекламе</a></li>
-    <li><a href="https://support.google.com/admob/answer/7676680?hl=ru">Персонализированная и неперсонализированная реклама (справка Google AdMob)</a></li>
+        <li><a href="https://yandex.ru/legal/confidential/">Политика конфиденциальности Яндекса</a> (реклама, AppMetrica)</li>
+    <li><a href="https://yandex.ru/legal/metrica_agreement/">Соглашение Яндекса об обработке данных</a> (AppMetrica)</li>
+    <li><a href="https://www.cloudflare.com/privacypolicy/">Политика конфиденциальности Cloudflare</a> (хостинг сервера рейтинга)</li>
+    <li><a href="https://policies.google.com/privacy?hl=ru">Политика конфиденциальности Google</a> (реклама AdMob, Google Play, Google Play Игры)</li>
     <li><a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&amp;ldt=privacynotice&amp;ldl=ru">Уведомление о конфиденциальности Google Payments</a></li>
   </ul>
 
